@@ -5,12 +5,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0409-longest-palindrome](https://github.com/DarshanJha-07afk/leetcodesubmisson/tree/master/0409-longest-palindrome) |
+| [1189-maximum-number-of-balloons](https://github.com/DarshanJha-07afk/leetcodesubmisson/tree/master/1189-maximum-number-of-balloons) |
 ## String
 |  |
 | ------- |
 | [0409-longest-palindrome](https://github.com/DarshanJha-07afk/leetcodesubmisson/tree/master/0409-longest-palindrome) |
+| [1189-maximum-number-of-balloons](https://github.com/DarshanJha-07afk/leetcodesubmisson/tree/master/1189-maximum-number-of-balloons) |
 ## Greedy
 |  |
 | ------- |
 | [0409-longest-palindrome](https://github.com/DarshanJha-07afk/leetcodesubmisson/tree/master/0409-longest-palindrome) |
+## Counting
+|  |
+| ------- |
+| [1189-maximum-number-of-balloons](https://github.com/DarshanJha-07afk/leetcodesubmisson/tree/master/1189-maximum-number-of-balloons) |
 <!---LeetCode Topics End-->
