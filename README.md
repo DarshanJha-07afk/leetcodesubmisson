@@ -19,4 +19,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1189-maximum-number-of-balloons](https://github.com/DarshanJha-07afk/leetcodesubmisson/tree/master/1189-maximum-number-of-balloons) |
+## Linked List
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/DarshanJha-07afk/leetcodesubmisson/tree/master/0206-reverse-linked-list) |
+## Recursion
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/DarshanJha-07afk/leetcodesubmisson/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->
